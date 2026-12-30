@@ -13,6 +13,10 @@
 
 This integration is built and maintained by Automatio, the company behind the API.
 
+## Demo
+
+[A recording of 59 seconds, uncut](https://github.com/automatio-co/pipecat-automatio/blob/main/demo/demo.mp4): the caller starts a task, asks something else while it runs, and then hears the result. [`demo/record_demo.py`](https://github.com/automatio-co/pipecat-automatio/blob/main/demo/record_demo.py) recorded it with a scripted caller in a real Pipecat pipeline. The language model was Claude Haiku, and Whisper and Piper did the speech.
+
 ## Installation
 
 ```bash
